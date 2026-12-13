@@ -38,8 +38,6 @@ KYC (Know Your Customer) here means an identity-verification requirement. If Cla
 3. State the actual verification issue concisely. Offer an English reason, adapted to the user's facts: "I purchased a Claude subscription, but immediately afterward I was asked to complete identity verification (KYC). I am unable to complete the verification and would like a refund." If the user simply chooses not to proceed, say so truthfully instead of claiming inability. Mention unavailable paid access only if true.
 4. Preserve the receipt, order number, verification prompt (redacted), and submission timestamp. If refused, seek human Google Play support and Anthropic developer review in parallel. After 48 hours, prioritize the developer route as well; do not tell the user all remedies are lost.
 
-Never suggest fabricated identity details, bypassing verification, or claiming an unauthorized transaction when the purchase was authorized. Do not publish identity documents or the user's private case. The practical tip is not an independently verified successful case.
-
 ## After the first app-store denial
 
 Do not treat an automated rejection as the final opportunity. Use human support and available reconsideration channels; provide new or clarified evidence rather than identical repeated submissions. Research public user reports of successful store refunds and reversals; distinguish approval, actual funds received and whether human intervention was documented. Do not promise that support has override authority. See `message-templates.md` for Apple and Google human-review messages.
