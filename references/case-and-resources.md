@@ -1,6 +1,6 @@
 # Public refund and dispute case library
 
-Research updated: 2026-12-13. The library contains 44 public records (36 Claude-specific and 8 comparable cases), including 15 newly added international and local-language records. These include refund reports, refund authorization, partial recovery and account restoration, not 44 confirmed cash refunds. This library uses only publicly available third-party sources; no private customer records, correspondence, account IDs, screenshots, or private case histories are included. Summaries omit private contact details and unnecessary individual identifiers. No screenshots, attachments or direct refund-image links are included. Public source links are retained for verification; those external pages may identify the authors or include personal details, so this is data minimization rather than full anonymization. Do not republish identifying details. Summaries are intentionally brief. Reopen the source and check updates before citing it to a user or authority.
+Research updated: 2026-12-13. The library contains 50 public records (42 Claude-specific and 8 comparable cases), including 21 recently added international and local-language records. These include refund reports, refund authorization, partial recovery and account restoration, not 50 confirmed cash refunds. This library uses only publicly available third-party sources; no private customer records, correspondence, account IDs, screenshots, or private case histories are included. Summaries omit private contact details and unnecessary individual identifiers. No screenshots, attachments or direct refund-image links are included. Public source links are retained for verification; those external pages may identify the authors or include personal details, so this is data minimization rather than full anonymization. Do not republish identifying details. Summaries are intentionally brief. Reopen the source and check updates before citing it to a user or authority.
 
 ## Evidence and outcome labels
 
@@ -9,7 +9,7 @@ Research updated: 2026-12-13. The library contains 44 public records (36 Claude-
 - **Self-report**: a public community post or GitHub comment. It is not an independently authenticated bank record or a finding by Anthropic. The method and causation may remain uncertain.
 - **Mixed / unresolved**: partial recovery, refund confirmation without receipt, account restoration without refund, or no reported remedy. Do not count these as complete successes.
 
-## A. Claude-specific public cases (36)
+## A. Claude-specific public cases (42)
 
 ### C01 — Media intervention after account suspension and disputed charges (US)
 - Date: June 2026. Source: [ABC7 / 7 On Your Side](https://abc7news.com/amp/post/anthropic-ai-hack-martinez-california-man-says-fraudulent-charges-racked-euros-claude-account/19366402/).
@@ -250,6 +250,48 @@ Research updated: 2026-12-13. The library contains 44 public records (36 Claude-
 - Outcome: article reports successful refunds in both examples.
 - Evidence: secondary reporting of community experiences; underlying original posts were not separately authenticated.
 - Lesson: contact the relevant store's human team even after a rejected web application or unsuccessful merchant correspondence.
+
+### C37 — India-linked billing: Google Play refund after account suspension
+- Date: November 2026. Source: [Reddit case update](https://www.reddit.com/r/ClaudeCode/comments/1xxvuv5/claude_code_pro_account_suspended_and_support_not/).
+- Route: sought help for a suspended paid Pro account and requested restoration or reimbursement. The poster subsequently obtained a refund through Google Play.
+- Outcome: poster reported receiving the refund. Account restoration was not established.
+- Evidence: self-report, indexed thread excerpt; Indian-rupee billing, residence not independently established.
+- Lesson: pursue the actual app-store refund route even when Anthropic support has not resolved the restriction.
+
+### C38 — India: Google Play refund after identity-verification difficulty
+- Date: 2026. Source: [Reddit verification discussion](https://www.reddit.com/r/claude/comments/1wwcpz5/need_help_with_claudepersona_verification_issue/).
+- Route: sought assistance with Claude identity verification and pursued Google Play reimbursement.
+- Outcome: poster's update states that Google Play refunded the purchase and cancelled the subscription on the third day.
+- Evidence: self-report, indexed thread excerpt. Exact refund-request timing and human-review steps are not established.
+- Lesson: if verification interrupts a paid subscription, promptly request a store refund and track cancellation separately.
+
+### C39 — South Korea: accidental annual subscription refunded
+- Date: 2026. Source: [Korean first-person refund article](https://seoyoan.com/%ED%81%B4%EB%A1%9C%EB%93%9C-%ED%99%98%EB%B6%88/).
+- Route: used Claude's Get Help messenger, selected the refund request option and accidental purchase as the reason, then agreed to cancellation and refund.
+- Outcome: author describes processing of a full annual subscription refund.
+- Evidence: self-report, indexed article excerpt; actual bank settlement not separately established.
+- Lesson: use the accidental-purchase refund workflow promptly when the selected subscription period was incorrect.
+
+### C40 — EU: full refund after written withdrawal
+- Date: October 2026. Source: [German-language first-person account](https://arneiron.net/de/2026/10/19/eu-14-day-withdrawal-ai-subscription-de/).
+- Route: exercised the EU withdrawal right for a Claude Max purchase.
+- Outcome: author reports that Anthropic issued a full credit and refunded the original card about one day after withdrawal.
+- Evidence: self-report, indexed article excerpt.
+- Lesson: where the withdrawal right applies, clearly request withdrawal and reimbursement rather than only cancelling renewal.
+
+### C41 — Automated refund approved for performance problems
+- Date: 2025. Source: [Reddit first-person report](https://www.reddit.com/r/Anthropic/comments/1nez0aa/i_asked_for_a_refund_on_claude_and_got_it/).
+- Route: opened Claude Help, followed the support bot's refund workflow and selected the performance-related reason.
+- Outcome: refund confirmation email arrived immediately; bank credit was expected within five working days.
+- Evidence: self-report, original post reviewed; actual settlement not documented, country unspecified.
+- Lesson: use the matching refund category first and retain the approval email before escalating.
+
+### C42 — Refund and account restoration after an appeal
+- Date: 2026. Source: [Reddit account suspension discussion](https://www.reddit.com/r/Anthropic/comments/1tdxan3/need_help_claude_account_disabled_during_work/), a commenter's separate experience.
+- Route: completed the appeal form linked in the suspension notice and explained ordinary account use and a possible connection-related cause of the restriction.
+- Outcome: commenter reported a refund and subsequent account restoration within four or five days.
+- Evidence: self-report, original comment reviewed; country unspecified and the precise cause of suspension was not established.
+- Lesson: explain the circumstances concisely through the official appeal form and continue seeking reinstatement even after a refund.
 
 ## B. Comparable non-Claude cases (8)
 
