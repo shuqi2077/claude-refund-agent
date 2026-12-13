@@ -11,7 +11,7 @@ Ein unabhängiger, quelloffener Agent Skill für Claude-Abonnementerstattungen, 
 - Menschlichen Support, Unternehmensleitung, Verbraucherschlichtung, BBB, US-Verbraucherschutzstellen und lokale sowie internationale Verbraucher- und Technologiemedien parallel ansprechen.
 - Unterstützung bei Datenauskunft, Kontosperren, Datenschutzbeschwerden und geeigneten Rechtswegen.
 - Vorhandene Nachweise wiederverwenden, gescheiterte Schritte nicht wiederholen, kurze Nachrichten und direkte Kontaktwege bereitstellen.
-- 29 öffentliche Fallberichte, darunter erfolgreiche, teilweise gelöste und erfolglose Fälle; nicht 29 bestätigte Zahlungseingänge.
+- 44 öffentliche Fallberichte, darunter erfolgreiche, teilweise gelöste und erfolglose Fälle; nicht 44 bestätigte Zahlungseingänge.
 
 ## Schnellstart
 
