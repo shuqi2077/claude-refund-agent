@@ -1,6 +1,6 @@
 # Public refund and dispute case library
 
-Research checked: 2026-12-12. v11 adds 15 public records (12 Claude-specific and 3 comparable cases) to the existing 14. These include refund reports, refund authorization, partial recovery and account restoration, not 29 confirmed cash refunds. This library uses only publicly available third-party sources; no private customer records, correspondence, account IDs, screenshots, or private case histories are included. Summaries omit private contact details and unnecessary individual identifiers. No screenshots, attachments or direct refund-image links are included. Public source links are retained for verification; those external pages may identify the authors or include personal details, so this is data minimization rather than full anonymization. Do not republish identifying details. Summaries are intentionally brief. Reopen the source and check updates before citing it to a user or authority.
+Research updated: 2026-12-13. The library contains 44 public records (36 Claude-specific and 8 comparable cases), including 15 newly added international and local-language records. These include refund reports, refund authorization, partial recovery and account restoration, not 44 confirmed cash refunds. This library uses only publicly available third-party sources; no private customer records, correspondence, account IDs, screenshots, or private case histories are included. Summaries omit private contact details and unnecessary individual identifiers. No screenshots, attachments or direct refund-image links are included. Public source links are retained for verification; those external pages may identify the authors or include personal details, so this is data minimization rather than full anonymization. Do not republish identifying details. Summaries are intentionally brief. Reopen the source and check updates before citing it to a user or authority.
 
 ## Evidence and outcome labels
 
@@ -9,7 +9,7 @@ Research checked: 2026-12-12. v11 adds 15 public records (12 Claude-specific and
 - **Self-report**: a public community post or GitHub comment. It is not an independently authenticated bank record or a finding by Anthropic. The method and causation may remain uncertain.
 - **Mixed / unresolved**: partial recovery, refund confirmation without receipt, account restoration without refund, or no reported remedy. Do not count these as complete successes.
 
-## A. Claude-specific public cases (21)
+## A. Claude-specific public cases (36)
 
 ### C01 — Media intervention after account suspension and disputed charges (US)
 - Date: June 2026. Source: [ABC7 / 7 On Your Side](https://abc7news.com/amp/post/anthropic-ai-hack-martinez-california-man-says-fraudulent-charges-racked-euros-claude-account/19366402/).
@@ -145,6 +145,111 @@ Research checked: 2026-12-12. v11 adds 15 public records (12 Claude-specific and
 - Route: customer reported inability to complete identity verification, two Google refund denials and contradictory Anthropic support answers; submitted BBB complaint.
 - Outcome: customer stated verification had succeeded and access was restored; withdrew the refund request. Evidence: public complaint and customer update, not a cash refund. No proof BBB caused the resolution.
 - Action: BBB may be a useful additional channel if eligible; distinguish access recovery from a refund. See the separate agency playbook.
+
+### C22 — Google Play: refund received after human support and expert review (Chinese-language forum)
+- Date: August 2026. Source: [V2EX discussion](https://edge.v2ex.com/t/1230589).
+- Route: initial refund refusal after suspension; contacted Google Support through live chat and provided a consolidated PDF of correspondence with Anthropic. Google referred the case for specialist review.
+- Outcome: poster reported approval about a day after escalation and confirmed the money was returned.
+- Evidence: self-report, indexed original-thread excerpt.
+- Lesson: a rejected automated request can be escalated with an organized evidence packet.
+
+### C23 — Google Play: human adviser reverses initial refusal (Chinese-language forum)
+- Date: October 2026. Source: [LINUX DO discussion](https://linux.do/t/topic/2998194).
+- Route: self-service refund request failed; contacted a Chinese-speaking human Google Play adviser through the web interface.
+- Outcome: poster reported a successful refund after human intervention.
+- Evidence: self-report, indexed thread excerpt; bank settlement not separately documented in the retrieved text.
+- Lesson: use the web support chat and request manual review after the first rejection.
+
+### C24 — Google Play: developer ticket followed by refund (Chinese-language forum)
+- Date: September 2026. Source: [LINUX DO discussion](https://linux.do/t/topic/2893802?tl=zh_CN).
+- Route: disputed two paid Max orders following account or entitlement problems; contacted both Google and Anthropic. Submitted another Anthropic ticket.
+- Outcome: the following day, a Google Play refund appeared for one account, after roughly two weeks of efforts. The retrieved excerpt does not establish recovery of both orders.
+- Evidence: self-report, indexed thread excerpt.
+- Lesson: continue developer-side review alongside Google support and track each order separately.
+
+### C25 — App Store gift-card purchase: full refund following suspension (Chinese-language forum)
+- Date: October 2026. Source: [LINUX DO refund discussion](https://linux.do/t/topic/2973140).
+- Route: Apple App Store subscription paid with gift-card balance; account suspended before use.
+- Outcome: commenter reported a full refund.
+- Evidence: self-report, indexed discussion excerpt; precise escalation steps not stated.
+- Lesson: app-store balance purchases are also worth pursuing through the store's refund process.
+
+### C26 — Japan: accidental annual plan refunded through support
+- Date: March 2026. Source: [Japanese first-person article](https://library.libecity.com/articles/01KMW7RV9D2H7J25BQEGNDDXTN).
+- Route: contacted Anthropic via Get Help the day after purchasing an annual plan instead of monthly; selected accidental purchase and confirmed cancellation.
+- Outcome: support confirmed processing a full annual-plan refund and quoted 5–10 business days for credit. Author describes successful refund; an April reader also reported completion after using the method.
+- Evidence: self-report, article and reader update; not a suspension dispute.
+- Lesson: act immediately on incorrect subscription periods and use the accidental-purchase category where it matches the facts.
+
+### C27 — Brazil: refund after complaint about unusable paid service
+- Date: February–March 2026. Source: [Reclame AQUI resolved complaint](https://www.reclameaqui.com.br/anthropic-pbc-claude-ai/limite-de-uso-do-claude-e-muito-baixo-e-impede-a-conclusao-de-tarefas-solicito-cancelamento-e-reembolso_S-7ZyBztCP-m5Ej8/).
+- Route: requested cancellation and reimbursement because usage limits prevented completion of work; published complaint on a Brazilian consumer platform.
+- Outcome: consumer marked the complaint resolved and confirmed reimbursement in early March.
+- Evidence: public consumer self-report, indexed complaint and resolution.
+- Lesson: Reclame AQUI is an additional public consumer escalation channel in Brazil.
+
+### C28 — Brazil: Team subscription partially refunded after billing dispute
+- Date: November 2026. Source: [Reclame AQUI Team billing complaint](https://www.reclameaqui.com.br/anthropic-pbc-claude-ai/contestei-cobrancas-do-claude-team-e-quero-reembolso-total-e-desvinculacao-da-conta_j54IT8QkdWj00GP8/).
+- Route: contested Team subscription charges and requested refund and removal from the organization.
+- Outcome: consumer reported Anthropic confirmed cancellation and processing of an unused-period refund for one subscription; additional billing and account issues remained.
+- Evidence: self-report, indexed complaint; partial recovery, settlement unconfirmed.
+- Lesson: request separate decisions on each subscription, refund and organization membership.
+
+### C29 — United Kingdom: reinstatement and unused-period refund, residual claim refused
+- Date: August 2026. Source: [public Reddit report archive](https://www.reddit.com/r/Claude_reports/comments/1w37dcv/rclaudeai_uk_max_20x_idle_usage_documented/).
+- Route: documented disputed usage, appealed account restriction, and pursued billing review.
+- Outcome: poster reported reinstatement and a partial unused-period refund; further subscription and prepaid-credit refund requests were refused.
+- Evidence: self-report, archived post.
+- Lesson: treat account restoration, subscription reimbursement and usage-credit recovery as separate outcomes.
+
+### C30 — Australia-linked billing: refund notice but funds not received
+- Date: 2026. Source: [Reddit annual subscription dispute](https://www.reddit.com/r/claude/comments/1wwpa5s/anthropic_says_my_a340_claude_pro_payment_was/).
+- Route: followed up on an annual-plan refund after account closure; sought an acquirer reference number (ARN) to trace the refund.
+- Outcome: no funds received after approximately three weeks at the time of the post.
+- Evidence: self-report; Australian-dollar billing, residence not established.
+- Lesson: seek a traceable refund reference and confirm credit with the card issuer.
+
+### C31 — Canada: repeated refund refusal after an earlier payment-related refund
+- Date: 2026. Source: [Reddit support dispute](https://www.reddit.com/r/Anthropic/comments/1r912gc/does_anthropic_block_people_from_support_and_stop/).
+- Route: attempted monthly subscription and sought refund through Anthropic; support cited an earlier refund when refusing the later request.
+- Outcome: unresolved in the retrieved report; consumer stated they were based in Canada.
+- Evidence: self-report.
+- Lesson: distinguish separate transactions and ask for invoice-specific human review.
+
+### C32 — India: Google Play plan upgrade and unused-period refund request
+- Date: November 2026. Source: [Reddit billing migration discussion](https://www.reddit.com/r/claude/comments/1y3abvu/upgrading_from_claude_pro_max_ultra_has_anyone/).
+- Route: Android subscriber contacted Claude support about unused Max subscription value when considering a change to web billing and a higher plan.
+- Outcome: no confirmed refund in the retrieved report.
+- Evidence: self-report; consumer stated they were in India.
+- Lesson: verify refund and billing migration options before purchasing another plan.
+
+### C33 — New Zealand-dollar billing: continued charges after suspension
+- Date: May 2024. Source: [Reddit subscription complaint](https://www.reddit.com/r/ClaudeAI/comments/1clc49c).
+- Route: sought refund and cancellation after account suspension and loss of billing-page access.
+- Outcome: consumer reported continued charges and no refund despite the suspension message referring to automatic reimbursement.
+- Evidence: self-report; NZD billing, residence not established.
+- Lesson: verify cancellation independently and separately dispute subsequent charges.
+
+### C34 — Türkiye: paid App Store subscription not activated
+- Date: December 2025. Source: [Şikayetvar complaint](https://www.sikayetvar.com/anthropic/anthropic-odeme-yapildi-abonelik-aktif-edilmedi-ve-iade-talebim-karsilanmadi).
+- Route: tried restoring the purchase, contacted Apple Support, and filed a public local-language complaint requesting cancellation and full refund.
+- Outcome: no resolution reported on the retrieved page.
+- Evidence: self-report.
+- Lesson: preserve proof of failed subscription activation and pursue Apple human billing review and local consumer channels.
+
+### C35 — South Korea: human billing intervention after automated refund failed to arrive
+- Date: October 2025 article with subsequent update. Source: [Korean first-person refund guide](https://avada.tistory.com/3806).
+- Route: requested annual-to-monthly plan change through the support bot; when the refund did not arrive, disputed the charge with the card issuer and contacted a human agent through live chat.
+- Outcome: author reported that the human agent promptly processed the refund. Actual settlement is not independently confirmed.
+- Evidence: self-report, full article and update.
+- Lesson: pursue human billing review and an issuer dispute when an automated refund remains outstanding. The author also bought another subscription to access live chat; this is a description of the case, not a required step.
+
+### C36 — Apple and Google Play: human support succeeds after online refusal (secondary report)
+- Date: October 2026. Source: [Chinese consumer technology article](https://post.smzdm.com/p/axkoe3g3/).
+- Route: article recounts an Apple web refund refusal followed by human-support escalation; also describes an annual Google Play subscriber obtaining a refund after contacting Google support when Anthropic was unresponsive.
+- Outcome: article reports successful refunds in both examples.
+- Evidence: secondary reporting of community experiences; underlying original posts were not separately authenticated.
+- Lesson: contact the relevant store's human team even after a rejected web application or unsuccessful merchant correspondence.
 
 ## B. Comparable non-Claude cases (8)
 
