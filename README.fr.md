@@ -11,7 +11,7 @@ Un Agent Skill indépendant et open source pour les remboursements d’abonnemen
 - Démarches parallèles auprès du support humain, des dirigeants, des médiateurs de la consommation, du BBB, des services américains de protection des consommateurs et des médias spécialisés locaux et internationaux.
 - Accès aux données, réexamen des suspensions, réclamations de confidentialité et voies de recours adaptées.
 - Réutilisation des preuves, sans répéter les démarches infructueuses, avec messages prêts à envoyer et contacts directs.
-- 29 cas publics, comprenant des succès, des résultats partiels et des échecs, et non 29 remboursements effectivement reçus.
+- 44 cas publics, comprenant des succès, des résultats partiels et des échecs, et non 44 remboursements effectivement reçus.
 
 ## Démarrage rapide
 
