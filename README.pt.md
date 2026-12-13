@@ -11,7 +11,7 @@ Um Agent Skill independente e de código aberto para reembolsos do Claude, recup
 - Contactos paralelos com apoio humano, executivos, mediadores de consumo, BBB, órgãos estaduais dos EUA e meios de comunicação locais e internacionais de tecnologia e defesa do consumidor.
 - Pedidos de acesso a dados, revisão de suspensões, reclamações de privacidade e vias legais adequadas.
 - Reutiliza provas, evita repetir tentativas infrutíferas e oferece mensagens prontas e contactos diretos.
-- 44 casos públicos com resultados positivos, parciais e negativos, não 44 reembolsos recebidos e confirmados.
+- 50 casos públicos com resultados positivos, parciais e negativos, não 50 reembolsos recebidos e confirmados.
 
 ## Início rápido
 
