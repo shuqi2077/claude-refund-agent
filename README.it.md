@@ -11,7 +11,7 @@ Un Agent Skill indipendente e open source per rimborsi di Claude, recupero dell‚
 - Contatti paralleli con assistenza umana, dirigenti, organismi di conciliazione, BBB, autorit√† statali statunitensi e media locali e internazionali dedicati a tecnologia e consumatori.
 - Richieste di accesso ai dati, riesame delle sospensioni, reclami privacy e rimedi legali appropriati.
 - Riutilizza le prove, evita di ripetere tentativi falliti e fornisce messaggi pronti e contatti diretti.
-- 29 casi pubblici con esiti positivi, parziali e negativi; non sono 29 rimborsi effettivamente ricevuti.
+- 44 casi pubblici con esiti positivi, parziali e negativi; non sono 44 rimborsi effettivamente ricevuti.
 
 ## Avvio rapido
 
