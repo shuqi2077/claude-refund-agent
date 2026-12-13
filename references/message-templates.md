@@ -23,6 +23,10 @@ Kind regards,
 
 ## 2. Targeted executive escalation
 
+**To:** support@mail.anthropic.com (prefer the existing authentic ticket's Reply-To).
+
+**CC:** paulsmith@anthropic.com, daniela@anthropic.com, dario@anthropic.com (published business contacts; delivery not guaranteed). Include the original ticket reference.
+
 **Subject:** Executive assistance requested – unresolved Claude subscription dispute
 
 Dear [verified contact or executive team],
@@ -118,6 +122,18 @@ Kind regards,
 
 Please provide the written reasons and applicable card-network rules supporting your decision, and confirm whether a chargeback was actually submitted to the network or declined at the initial review stage. Please also provide your formal complaint procedure and applicable review deadlines.
 
+## 11A. Apple App Store — human review after initial refusal
+
+Contact https://getsupport.apple.com/ via available human chat or phone, and request reconsideration in the refund portal if offered.
+
+My Claude subscription refund request was denied. My order reference is [reference]. [Brief facts and evidence.] Please arrange a manual review by a human billing adviser. If necessary, please escalate to a senior adviser or the refund review team.
+
+## 11B. Google Play — human review after initial refusal
+
+Contact https://support.google.com/googleplay/gethelp via available human support options.
+
+My Claude subscription refund request was denied. My GPA order number is [reference]. [Brief facts and evidence.] Please arrange a manual review by a human agent, escalating to a supervisor or billing specialist if needed.
+
 ## 11. Google Play developer refund request
 
 Dear Anthropic Support Team,
@@ -177,3 +193,18 @@ My formal data access request remains [unanswered/incomplete/refused]. Please pr
 ## 17. Privacy authority complaint
 
 I request review of [controller]'s handling of my personal data request under [applicable law]. I submitted the request on [date] and received [response or lack of response]. The unresolved issues are [specific data and statutory rights]. I attach the original request, relevant correspondence and evidence. Please assess the matter within your jurisdiction and assist with appropriate data-protection remedies. I am not asking the privacy authority to adjudicate a subscription refund.
+
+## Recurring refund follow-up
+
+**To:** support@mail.anthropic.com (prefer the existing authentic ticket's Reply-To).
+
+**Subject:** Follow-up on outstanding Claude refund — [ticket reference]
+
+Dear Anthropic Support,
+
+I am following up on my refund request dated [date]. The refund remains outstanding. [Briefly mention any new evidence or missed promised response date.] Please arrange human review, confirm the current status, and let me know when I can expect the next substantive update.
+
+Kind regards,
+[Name]
+
+Suggested follow-up interval: every 3–5 business days, adjusted for promised response dates, deadlines and new evidence. Offer scheduled tracking with user consent; check available correspondence and refund status, draft the next follow-up and remind the user. Obtain separate authorization before sending. Continue until funds actually arrive or the user elects to stop.
