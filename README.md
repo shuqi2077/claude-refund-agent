@@ -11,7 +11,7 @@ An independent, open-source Agent Skill for Claude subscription refunds, account
 - Seeks human support, executive escalation, consumer mediation, BBB, state consumer protection offices, and local and international consumer and technology media in parallel.
 - Helps with privacy access requests, review of account restrictions, data recovery and appropriate legal routes.
 - Reuses existing evidence, avoids repeating failed steps, and provides copy-ready messages and direct contact routes.
-- Includes 29 public case records, including successful, partial and unsuccessful outcomes. These are not 29 confirmed refunds.
+- Includes 44 public case records, including successful, partial and unsuccessful outcomes. These are not 44 confirmed refunds.
 
 ## Quick start
 
