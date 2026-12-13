@@ -11,7 +11,7 @@ Un Agent Skill independiente y de código abierto para reembolsos de Claude, rec
 - Escalamiento paralelo al soporte humano, directivos, mediadores de consumo, BBB, oficinas estatales estadounidenses y medios de tecnología y consumo nacionales e internacionales.
 - Solicitudes de acceso a datos, revisión de suspensiones, reclamaciones de privacidad y vías legales apropiadas.
 - Reutiliza pruebas, evita repetir pasos fallidos y ofrece mensajes listos para enviar y contactos directos.
-- 29 casos públicos con resultados positivos, parciales y negativos; no son 29 reembolsos confirmados.
+- 44 casos públicos con resultados positivos, parciales y negativos; no son 44 reembolsos confirmados.
 
 ## Inicio rápido
 
