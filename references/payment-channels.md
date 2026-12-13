@@ -4,8 +4,8 @@ Official guidance checked 2026-12-12. Recheck policies and deadlines before use.
 
 | Purchase channel | First route | If unsuccessful |
 |---|---|---|
-| Apple App Store | Apple refund portal | Apple Support; applicable consumer remedies |
-| Google Play | Google refund request promptly; developer review | Anthropic Support with GPA order reference; applicable consumer remedies |
+| Apple App Store | Apple refund portal | Reconsideration plus human Apple Support billing adviser, senior adviser if needed; applicable consumer remedies |
+| Google Play | Google refund request promptly; developer review | Human Google Play Support and manual reconsideration; supervisor and Anthropic developer review in parallel |
 | Claude website, direct card payment | Brief merchant refund attempt; prioritize eligible chargeback as first external recovery route | Formal bank complaint and ombudsman; human/executive escalation, mediation or media |
 | Other or unclear | Identify actual seller and its refund procedure | Appropriate issuer or consumer remedies |
 
@@ -15,16 +15,21 @@ Official guidance checked 2026-12-12. Recheck policies and deadlines before use.
 - Official instructions: https://support.apple.com/en-us/118223
 - Apple Support: https://getsupport.apple.com/
 
-Sign in with the purchasing Apple Account, select Request a refund, select the truthful reason and Claude subscription, and submit. Apple generally provides an update within 24–48 hours, not necessarily approval or funds credited. If refused or the form is unavailable, contact Apple Support and ask what review options are available. Anthropic's official refund guide says it cannot refund App Store charges. Cancel future renewals separately. Account reinstatement and data access remain separate Anthropic issues.
+Sign in with the purchasing Apple Account, select Request a refund, select the truthful reason and Claude subscription, and submit. Apple generally provides an update within 24–48 hours, not necessarily approval or funds credited. If the first refund request is denied, actively request reconsideration in the portal if offered and contact Apple Support at https://getsupport.apple.com/ via available human chat or phone. Ask a billing adviser to manually review the refusal with the receipt, previous decision and evidence of lost paid access. If unresolved, ask for a senior adviser or billing escalation. Even when the portal has no further review option, ask human support what alternatives remain. Human intervention may help but does not guarantee reversal. Anthropic's official refund guide says it cannot refund App Store charges. Cancel future renewals separately. Account reinstatement and data access remain separate Anthropic issues.
 
 ## Google Play
 
 - Refund procedure: https://support.google.com/googleplay/answer/15574897
 - Refund policies: https://support.google.com/googleplay/answer/2479637
 - Order history: https://play.google.com/store/account/orderhistory
+- Google Play human support: https://support.google.com/googleplay/gethelp (contact options vary by country/account)
 - Developer support: https://support.claude.com/en/articles/9015913-how-to-get-support
 
-Use Google's refund form promptly or select Report a problem for the order in the purchasing Google Account's order history. Google generally directs requests after 48 hours to the developer; this is not an automatic approval rule or universal legal deadline. Google says decisions usually take one day, sometimes up to four. Anthropic's official guide directs Android subscribers to its support team for eligibility review; for inactive subscriptions provide the Google Play account email or GPA order number. Use the applicable store/developer route, preserve both decisions if refused, and cancel unwanted renewals separately. Check local consumer rights and eligible payment remedies if unresolved.
+Use Google's refund form promptly or select Report a problem for the order in the purchasing Google Account's order history. Google generally directs requests after 48 hours to the developer; this is not an automatic approval rule or universal legal deadline. Google says decisions usually take one day, sometimes up to four. Anthropic's official guide directs Android subscribers to its support team for eligibility review; for inactive subscriptions provide the Google Play account email or GPA order number. If the first Google refund request is denied, seek a human Google Play support agent through Get Help, request manual reconsideration with the GPA order number, prior denial and supporting evidence, and ask for a supervisor or billing specialist if necessary. Pursue Anthropic's developer-side refund review in parallel, including focused executive CC on unresolved correspondence. Google may direct further refund requests to the developer rather than provide another review. Preserve the decisions and cancel unwanted renewals separately. Check local consumer rights and eligible payment remedies if unresolved.
+
+## After the first app-store denial
+
+Do not treat an automated rejection as the final opportunity. Use human support and available reconsideration channels; provide new or clarified evidence rather than identical repeated submissions. Research public user reports of successful store refunds and reversals; distinguish approval, actual funds received and whether human intervention was documented. Do not promise that support has override authority. See `message-templates.md` for Apple and Google human-review messages.
 
 ## Direct website card purchases: chargeback priority
 
